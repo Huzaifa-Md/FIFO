@@ -1,0 +1,50 @@
+ISim log file
+Running: /home/ise/fifo/tb_fifo_isim_beh.exe -intstyle ise -gui -tclbatch isim.cmd -wdb /home/ise/fifo/tb_fifo_isim_beh.wdb 
+ISim P.20131013 (signature 0xfbc00daa)
+----------------------------------------------------------------------
+WARNING:Security:42 - Your software subscription period has lapsed. Your current version of Xilinx tools will continue to function, but you no longer qualify for Xilinx software updates or new releases.
+
+
+----------------------------------------------------------------------
+This is a Full version of ISim.
+Time resolution is 1 ps
+# onerror resume
+# wave add /
+# run 1000 ns
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+T=0 | wr_en=0 rd_en=0 data_in=00000000 data_out=xxxxxxxx full=0 empty=1
+T=15000 | wr_en=1 rd_en=0 data_in=12153524 data_out=xxxxxxxx full=0 empty=1
+T=25000 | wr_en=1 rd_en=0 data_in=c0895e81 data_out=xxxxxxxx full=0 empty=0
+T=35000 | wr_en=1 rd_en=0 data_in=8484d609 data_out=xxxxxxxx full=0 empty=0
+T=45000 | wr_en=1 rd_en=0 data_in=b1f05663 data_out=xxxxxxxx full=0 empty=0
+T=55000 | wr_en=1 rd_en=0 data_in=06b97b0d data_out=xxxxxxxx full=0 empty=0
+T=65000 | wr_en=0 rd_en=0 data_in=06b97b0d data_out=xxxxxxxx full=0 empty=0
+T=75000 | wr_en=0 rd_en=1 data_in=06b97b0d data_out=xxxxxxxx full=0 empty=0
+T=85000 | wr_en=0 rd_en=1 data_in=06b97b0d data_out=12153524 full=0 empty=0
+T=95000 | wr_en=0 rd_en=1 data_in=06b97b0d data_out=c0895e81 full=0 empty=0
+T=105000 | wr_en=0 rd_en=1 data_in=06b97b0d data_out=8484d609 full=0 empty=0
+T=115000 | wr_en=0 rd_en=1 data_in=06b97b0d data_out=b1f05663 full=0 empty=0
+T=125000 | wr_en=0 rd_en=0 data_in=06b97b0d data_out=06b97b0d full=0 empty=1
+T=135000 | wr_en=1 rd_en=0 data_in=46df998d data_out=06b97b0d full=0 empty=1
+T=145000 | wr_en=1 rd_en=0 data_in=b2c28465 data_out=06b97b0d full=0 empty=0
+T=155000 | wr_en=1 rd_en=0 data_in=89375212 data_out=06b97b0d full=0 empty=0
+T=165000 | wr_en=1 rd_en=0 data_in=00f3e301 data_out=06b97b0d full=0 empty=0
+T=175000 | wr_en=1 rd_en=0 data_in=06d7cd0d data_out=06b97b0d full=0 empty=0
+T=185000 | wr_en=1 rd_en=0 data_in=3b23f176 data_out=06b97b0d full=0 empty=0
+T=195000 | wr_en=1 rd_en=0 data_in=1e8dcd3d data_out=06b97b0d full=0 empty=0
+T=205000 | wr_en=1 rd_en=0 data_in=76d457ed data_out=06b97b0d full=0 empty=0
+T=215000 | wr_en=1 rd_en=0 data_in=462df78c data_out=06b97b0d full=1 empty=0
+T=225000 | wr_en=0 rd_en=0 data_in=7cfde9f9 data_out=06b97b0d full=1 empty=0
+T=235000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=06b97b0d full=1 empty=0
+T=245000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=46df998d full=0 empty=0
+T=255000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=b2c28465 full=0 empty=0
+T=265000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=89375212 full=0 empty=0
+T=275000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=00f3e301 full=0 empty=0
+T=285000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=06d7cd0d full=0 empty=0
+T=295000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=3b23f176 full=0 empty=0
+T=305000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=1e8dcd3d full=0 empty=0
+T=315000 | wr_en=0 rd_en=1 data_in=7cfde9f9 data_out=76d457ed full=0 empty=1
+T=325000 | wr_en=0 rd_en=0 data_in=7cfde9f9 data_out=76d457ed full=0 empty=1
+Stopped at time : 345 ns :  in File "/home/ise/fifo/fifo_tb.v" Line 88 
+# exit 0

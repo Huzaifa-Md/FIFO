@@ -1,0 +1,13 @@
+
+
+
+// Instantiate the module
+fifo instance_name (
+    .clk(clk), 
+    .resetn(resetn), 
+    .cs(cs), 
+    .wr_en(wr_en), 
+    .rd_en(rd_en)
+    );
+
+

@@ -1,0 +1,137 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 3 -n
+3 -fastpaths -xml fifo.twx fifo.ncd -o fifo.twr fifo.pcf
+
+Design file:              fifo.ncd
+Physical constraint file: fifo.pcf
+Device,package,speed:     xc7a100t,csg324,C,-3 (PRODUCTION 1.10 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock clk
+------------+------------+------------+------------+------------+------------------+--------+
+            |Max Setup to|  Process   |Max Hold to |  Process   |                  | Clock  |
+Source      | clk (edge) |   Corner   | clk (edge) |   Corner   |Internal Clock(s) | Phase  |
+------------+------------+------------+------------+------------+------------------+--------+
+cs          |    0.688(R)|      FAST  |    1.956(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<0>  |   -0.282(R)|      FAST  |    2.368(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<1>  |   -0.365(R)|      FAST  |    2.432(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<2>  |   -0.319(R)|      FAST  |    2.399(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<3>  |   -0.238(R)|      FAST  |    2.275(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<4>  |   -0.231(R)|      FAST  |    2.265(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<5>  |   -0.247(R)|      FAST  |    2.289(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<6>  |   -0.280(R)|      FAST  |    2.349(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<7>  |   -0.080(R)|      FAST  |    2.081(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<8>  |   -0.209(R)|      FAST  |    2.268(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<9>  |   -0.130(R)|      FAST  |    2.146(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<10> |   -0.283(R)|      FAST  |    2.350(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<11> |    0.504(R)|      FAST  |    1.283(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<12> |    0.305(R)|      FAST  |    1.541(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<13> |    0.451(R)|      FAST  |    1.342(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<14> |    0.497(R)|      FAST  |    1.307(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<15> |    0.393(R)|      FAST  |    1.424(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<16> |    0.323(R)|      FAST  |    1.523(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<17> |    0.622(R)|      FAST  |    1.093(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<18> |    0.406(R)|      FAST  |    1.395(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<19> |    0.433(R)|      FAST  |    1.411(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<20> |    0.219(R)|      FAST  |    1.685(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<21> |    0.324(R)|      FAST  |    1.529(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<22> |    0.225(R)|      FAST  |    1.675(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<23> |    0.214(R)|      FAST  |    1.641(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<24> |    0.209(R)|      FAST  |    1.681(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<25> |    0.339(R)|      FAST  |    1.536(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<26> |    0.223(R)|      FAST  |    1.425(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<27> |    0.233(R)|      FAST  |    1.640(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<28> |    0.208(R)|      FAST  |    1.705(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<29> |    0.249(R)|      FAST  |    1.604(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<30> |    0.321(R)|      FAST  |    1.701(R)|      SLOW  |clk_BUFGP         |   0.000|
+data_in<31> |    0.364(R)|      FAST  |    1.679(R)|      SLOW  |clk_BUFGP         |   0.000|
+rd_en       |    0.366(R)|      FAST  |    1.997(R)|      SLOW  |clk_BUFGP         |   0.000|
+resetn      |    0.666(R)|      FAST  |    1.902(R)|      SLOW  |clk_BUFGP         |   0.000|
+wr_en       |    0.518(R)|      FAST  |    2.216(R)|      SLOW  |clk_BUFGP         |   0.000|
+------------+------------+------------+------------+------------+------------------+--------+
+
+Clock clk to Pad
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+            |Max (slowest) clk|  Process   |Min (fastest) clk|  Process   |                  | Clock  |
+Destination |  (edge) to PAD  |   Corner   |  (edge) to PAD  |   Corner   |Internal Clock(s) | Phase  |
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+data_out<0> |         7.825(R)|      SLOW  |         3.236(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<1> |         7.864(R)|      SLOW  |         3.281(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<2> |         7.870(R)|      SLOW  |         3.279(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<3> |         7.934(R)|      SLOW  |         3.308(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<4> |         7.884(R)|      SLOW  |         3.294(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<5> |         7.868(R)|      SLOW  |         3.285(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<6> |         7.875(R)|      SLOW  |         3.284(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<7> |         7.935(R)|      SLOW  |         3.308(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<8> |         7.886(R)|      SLOW  |         3.288(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<9> |         7.746(R)|      SLOW  |         3.199(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<10>|         7.730(R)|      SLOW  |         3.194(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<11>|         7.823(R)|      SLOW  |         3.253(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<12>|         7.784(R)|      SLOW  |         3.253(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<13>|         7.811(R)|      SLOW  |         3.271(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<14>|         7.857(R)|      SLOW  |         3.294(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<15>|         7.866(R)|      SLOW  |         3.302(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<16>|         7.879(R)|      SLOW  |         3.314(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<17>|         7.765(R)|      SLOW  |         3.257(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<18>|         7.770(R)|      SLOW  |         3.255(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<19>|         7.873(R)|      SLOW  |         3.320(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<20>|         7.816(R)|      SLOW  |         3.281(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<21>|         7.726(R)|      SLOW  |         3.243(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<22>|         7.848(R)|      SLOW  |         3.283(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<23>|         7.861(R)|      SLOW  |         3.300(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<24>|         7.815(R)|      SLOW  |         3.286(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<25>|         7.821(R)|      SLOW  |         3.282(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<26>|         7.934(R)|      SLOW  |         3.349(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<27>|         8.077(R)|      SLOW  |         3.428(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<28>|         7.921(R)|      SLOW  |         3.334(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<29>|         7.912(R)|      SLOW  |         3.333(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<30>|         7.994(R)|      SLOW  |         3.395(R)|      FAST  |clk_BUFGP         |   0.000|
+data_out<31>|         8.083(R)|      SLOW  |         3.447(R)|      FAST  |clk_BUFGP         |   0.000|
+empty       |         9.170(R)|      SLOW  |         3.717(R)|      FAST  |clk_BUFGP         |   0.000|
+full        |         9.450(R)|      SLOW  |         3.491(R)|      FAST  |clk_BUFGP         |   0.000|
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk            |    2.428|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Analysis completed Tue Aug 12 21:58:05 2025 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 764 MB
+
+
+

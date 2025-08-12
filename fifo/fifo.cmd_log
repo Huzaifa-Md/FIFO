@@ -1,0 +1,22 @@
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+xst -intstyle ise -ifn "/home/ise/fifo/fifo.xst" -ofn "/home/ise/fifo/fifo.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-3 fifo.ngc fifo.ngd  
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o fifo_map.ncd fifo.ngd fifo.pcf 
+par -w -intstyle ise -ol high -mt off fifo_map.ncd fifo.ncd fifo.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml fifo.twx fifo.ncd -o fifo.twr fifo.pcf 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-3 fifo.ngc fifo.ngd  
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o fifo_map.ncd fifo.ngd fifo.pcf 
+par -w -intstyle ise -ol high -mt off fifo_map.ncd fifo.ncd fifo.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml fifo.twx fifo.ncd -o fifo.twr fifo.pcf 
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o fifo_map.ncd fifo.ngd fifo.pcf 
+par -w -intstyle ise -ol high -mt off fifo_map.ncd fifo.ncd fifo.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml fifo.twx fifo.ncd -o fifo.twr fifo.pcf 
+netgen -intstyle ise -insert_glbl true -w -dir netgen/synthesis -ofmt verilog -sim fifo.ngc fifo_synthesis.v 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml fifo_preroute.twx fifo_map.ncd -o fifo_preroute.twr fifo.pcf 
+netgen -intstyle ise -s 3  -pcf fifo.pcf -sdf_anno true -sdf_path "netgen/map" -insert_glbl true -w -dir netgen/map -ofmt verilog -sim fifo_map.ncd fifo_map.v 
+vhdtdtfi -lang verilog -prj fifo -o /home/ise/fifo/fifo.tfi -lib work /home/ise/fifo//fifo.v -module fifo -template /opt/Xilinx/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 
